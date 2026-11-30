@@ -195,9 +195,19 @@ public class ConditionalForField {
       if ((jsonObj.get("countryMandate") != null && !jsonObj.get("countryMandate").isJsonNull()) && !jsonObj.get("countryMandate").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `countryMandate` to be a primitive type in the JSON string but got `%s`", jsonObj.get("countryMandate").toString()));
       }
-      // ensure the optional json data is an array if present
-      if (jsonObj.get("requiredWhen") != null && !jsonObj.get("requiredWhen").isJsonNull() && !jsonObj.get("requiredWhen").isJsonArray()) {
-        throw new IllegalArgumentException(String.format("Expected the field `requiredWhen` to be an array in the JSON string but got `%s`", jsonObj.get("requiredWhen").toString()));
+      if (jsonObj.get("requiredWhen") != null && !jsonObj.get("requiredWhen").isJsonNull()) {
+        JsonArray jsonArrayrequiredWhen = jsonObj.getAsJsonArray("requiredWhen");
+        if (jsonArrayrequiredWhen != null) {
+          // ensure the json data is an array
+          if (!jsonObj.get("requiredWhen").isJsonArray()) {
+            throw new IllegalArgumentException(String.format("Expected the field `requiredWhen` to be an array in the JSON string but got `%s`", jsonObj.get("requiredWhen").toString()));
+          }
+
+          // validate the optional field `requiredWhen` (array)
+          for (int i = 0; i < jsonArrayrequiredWhen.size(); i++) {
+            RequiredWhenField.validateJsonElement(jsonArrayrequiredWhen.get(i));
+          };
+        }
       }
   }
 

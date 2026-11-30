@@ -139,43 +139,20 @@ Class | Method | HTTP request | Description
 *TradingPartnersApi* | [**searchParticipants**](docs/EInvoicing/V1/TradingPartnersApi.md#searchparticipants) | **GET** /trading-partners | Returns a list of participants matching the input query.
 *TradingPartnersApi* | [**updateTradingPartner**](docs/EInvoicing/V1/TradingPartnersApi.md#updatetradingpartner) | **PUT** /trading-partners/{id} | Updates a trading partner using ID.
 
-<a name="documentation-for-A1099-V2-api-endpoints"></a>
-### A1099 V2 API Documentation
+<a name="documentation-for-CrossBorder-V1-api-endpoints"></a>
+### CrossBorder V1 API Documentation
 
 Class | Method | HTTP request | Description
 ------------ | ------------- | ------------- | -------------
-*CompaniesW9Api* | [**createCompany**](docs/A1099/V2/CompaniesW9Api.md#createcompany) | **POST** /w9/companies | Create a company
-*CompaniesW9Api* | [**deleteCompany**](docs/A1099/V2/CompaniesW9Api.md#deletecompany) | **DELETE** /w9/companies/{id} | Delete a company
-*CompaniesW9Api* | [**getCompanies**](docs/A1099/V2/CompaniesW9Api.md#getcompanies) | **GET** /w9/companies | List companies
-*CompaniesW9Api* | [**getCompany**](docs/A1099/V2/CompaniesW9Api.md#getcompany) | **GET** /w9/companies/{id} | Retrieve a company
-*CompaniesW9Api* | [**updateCompany**](docs/A1099/V2/CompaniesW9Api.md#updatecompany) | **PUT** /w9/companies/{id} | Update a company
-*Forms1099Api* | [**bulkUpsert1099Forms**](docs/A1099/V2/Forms1099Api.md#bulkupsert1099forms) | **POST** /1099/forms/$bulk-upsert | Create or update multiple 1099/1095/W2/1042S forms
-*Forms1099Api* | [**create1099Form**](docs/A1099/V2/Forms1099Api.md#create1099form) | **POST** /1099/forms | Create a 1099/1095/W2/1042S form
-*Forms1099Api* | [**delete1099Form**](docs/A1099/V2/Forms1099Api.md#delete1099form) | **DELETE** /1099/forms/{id} | Delete a 1099/1095/W2/1042S form
-*Forms1099Api* | [**get1099Form**](docs/A1099/V2/Forms1099Api.md#get1099form) | **GET** /1099/forms/{id} | Retrieve a 1099/1095/W2/1042S form
-*Forms1099Api* | [**get1099FormPdf**](docs/A1099/V2/Forms1099Api.md#get1099formpdf) | **GET** /1099/forms/{id}/pdf | Retrieve the PDF file for a 1099/1095/W2/1042S form
-*Forms1099Api* | [**list1099Forms**](docs/A1099/V2/Forms1099Api.md#list1099forms) | **GET** /1099/forms | List 1099/1095/W2/1042S forms
-*Forms1099Api* | [**update1099Form**](docs/A1099/V2/Forms1099Api.md#update1099form) | **PUT** /1099/forms/{id} | Update a 1099/1095/W2/1042S form
-*FormsW9Api* | [**createAndSendW9FormEmail**](docs/A1099/V2/FormsW9Api.md#createandsendw9formemail) | **POST** /w9/forms/$create-and-send-email | Create a minimal W9/W4/W8 form and sends the e-mail request
-*FormsW9Api* | [**createW9Form**](docs/A1099/V2/FormsW9Api.md#createw9form) | **POST** /w9/forms | Create a W9/W4/W8 form
-*FormsW9Api* | [**deleteW9Form**](docs/A1099/V2/FormsW9Api.md#deletew9form) | **DELETE** /w9/forms/{id} | Delete a W9/W4/W8 form
-*FormsW9Api* | [**getW9Form**](docs/A1099/V2/FormsW9Api.md#getw9form) | **GET** /w9/forms/{id} | Retrieve a W9/W4/W8 form
-*FormsW9Api* | [**getW9FormPdf**](docs/A1099/V2/FormsW9Api.md#getw9formpdf) | **GET** /w9/forms/{id}/pdf | Download the PDF for a W9/W4/W8 form.
-*FormsW9Api* | [**listW9Forms**](docs/A1099/V2/FormsW9Api.md#listw9forms) | **GET** /w9/forms | List W9/W4/W8 forms
-*FormsW9Api* | [**sendW9FormEmail**](docs/A1099/V2/FormsW9Api.md#sendw9formemail) | **POST** /w9/forms/{id}/$send-email | Send an email to the vendor/payee requesting they fill out a W9/W4/W8 form
-*FormsW9Api* | [**updateW9Form**](docs/A1099/V2/FormsW9Api.md#updatew9form) | **PUT** /w9/forms/{id} | Update a W9/W4/W8 form
-*FormsW9Api* | [**uploadW9Files**](docs/A1099/V2/FormsW9Api.md#uploadw9files) | **POST** /w9/forms/{id}/attachment | Replace the PDF file for a W9/W4/W8 form
-*Issuers1099Api* | [**createIssuer**](docs/A1099/V2/Issuers1099Api.md#createissuer) | **POST** /1099/issuers | Create an issuer
-*Issuers1099Api* | [**deleteIssuer**](docs/A1099/V2/Issuers1099Api.md#deleteissuer) | **DELETE** /1099/issuers/{id} | Delete an issuer
-*Issuers1099Api* | [**getIssuer**](docs/A1099/V2/Issuers1099Api.md#getissuer) | **GET** /1099/issuers/{id} | Retrieve an issuer
-*Issuers1099Api* | [**getIssuers**](docs/A1099/V2/Issuers1099Api.md#getissuers) | **GET** /1099/issuers | List issuers
-*Issuers1099Api* | [**resubmitRejectedForms**](docs/A1099/V2/Issuers1099Api.md#resubmitrejectedforms) | **POST** /1099/issuers/{issuerId}/$resubmit-rejected-forms | Request a replacement submission for an issuer's rejected forms
-*Issuers1099Api* | [**updateIssuer**](docs/A1099/V2/Issuers1099Api.md#updateissuer) | **PUT** /1099/issuers/{id} | Update an issuer
-*JobsApi* | [**getJob**](docs/A1099/V2/JobsApi.md#getjob) | **GET** /jobs/{id} | Retrieves information about the job
-*TinMatchesApi* | [**getBulkTinMatch**](docs/A1099/V2/TinMatchesApi.md#getbulktinmatch) | **GET** /tin-matches/$bulk/{id} | Get bulk TIN match details
-*TinMatchesApi* | [**getBulkTinMatchResults**](docs/A1099/V2/TinMatchesApi.md#getbulktinmatchresults) | **GET** /tin-matches/$bulk/{id}/results | List bulk TIN match results
-*TinMatchesApi* | [**performRealTimeTinMatch**](docs/A1099/V2/TinMatchesApi.md#performrealtimetinmatch) | **POST** /tin-matches/$real-time | Perform real time TIN Match
-*TinMatchesApi* | [**submitBulkTinMatch**](docs/A1099/V2/TinMatchesApi.md#submitbulktinmatch) | **POST** /tin-matches/$bulk | Submit bulk TIN match
+*CountryOfOriginApi* | [**predictCountryOfOrigin**](docs/CrossBorder/V1/CountryOfOriginApi.md#predictcountryoforigin) | **POST** /api/v1/trade/coo-predictions | Predict the likely country of origin for a product
+*DescriptionsApi* | [**enhanceDescription**](docs/CrossBorder/V1/DescriptionsApi.md#enhancedescription) | **POST** /api/v1/trade/descriptions | Enhance a plain product description into a customs-ready one
+*DutiesAndTaxesApi* | [**calculateLandedCost**](docs/CrossBorder/V1/DutiesAndTaxesApi.md#calculatelandedcost) | **POST** /api/v1/trade/calculations | Calculate duty, tax, and fees
+*HsClassificationApi* | [**classifyProduct**](docs/CrossBorder/V1/HsClassificationApi.md#classifyproduct) | **POST** /api/v1/trade/hs-classifications | Classify a product description to an HS code
+*PriceEstimatesApi* | [**predictPrice**](docs/CrossBorder/V1/PriceEstimatesApi.md#predictprice) | **POST** /api/v1/trade/price-predictions | Estimate a market price range for a product
+*RestrictionsApi* | [**checkRestrictions**](docs/CrossBorder/V1/RestrictionsApi.md#checkrestrictions) | **POST** /api/v1/trade/restrictions | Check import prohibitions, licences, and quotas
+*ScreeningsApi* | [**screenParties**](docs/CrossBorder/V1/ScreeningsApi.md#screenparties) | **POST** /api/v1/trade/screenings | Screen one or more parties against denied and restricted party lists
+*TariffSearchApi* | [**searchTariffs**](docs/CrossBorder/V1/TariffSearchApi.md#searchtariffs) | **POST** /api/v1/trade/tariff-search | Get a product's duty rates, restrictions and trade-remedy orders by effective date
+*WeightEstimatesApi* | [**predictWeight**](docs/CrossBorder/V1/WeightEstimatesApi.md#predictweight) | **POST** /api/v1/trade/weight-predictions | Estimate a weight range for a product
 
 <a name="documentation-for-models"></a>
 ## Documentation for Models
@@ -268,91 +245,51 @@ Class | Method | HTTP request | Description
  - [Avalara.SDK.model.EInvoicing.V1.WorkflowIds](docs/EInvoicing/V1/WorkflowIds.md)
 
 
-<a name="documentation-for-A1099-V2-models"></a>
-### A1099 V2 Model Documentation
+<a name="documentation-for-CrossBorder-V1-models"></a>
+### CrossBorder V1 Model Documentation
 
- - [Avalara.SDK.model.A1099.V2.BulkTinMatchAcceptedResponse](docs/A1099/V2/BulkTinMatchAcceptedResponse.md)
- - [Avalara.SDK.model.A1099.V2.BulkTinMatchIrsResponse](docs/A1099/V2/BulkTinMatchIrsResponse.md)
- - [Avalara.SDK.model.A1099.V2.BulkTinMatchRequest](docs/A1099/V2/BulkTinMatchRequest.md)
- - [Avalara.SDK.model.A1099.V2.BulkTinMatchRequestItem](docs/A1099/V2/BulkTinMatchRequestItem.md)
- - [Avalara.SDK.model.A1099.V2.BulkTinMatchResponse](docs/A1099/V2/BulkTinMatchResponse.md)
- - [Avalara.SDK.model.A1099.V2.BulkTinMatchResultItemResponse](docs/A1099/V2/BulkTinMatchResultItemResponse.md)
- - [Avalara.SDK.model.A1099.V2.CompanyRequest](docs/A1099/V2/CompanyRequest.md)
- - [Avalara.SDK.model.A1099.V2.CompanyResponse](docs/A1099/V2/CompanyResponse.md)
- - [Avalara.SDK.model.A1099.V2.CoveredIndividual](docs/A1099/V2/CoveredIndividual.md)
- - [Avalara.SDK.model.A1099.V2.CreateAndSendW9FormEmailRequest](docs/A1099/V2/CreateAndSendW9FormEmailRequest.md)
- - [Avalara.SDK.model.A1099.V2.CreateW9Form201Response](docs/A1099/V2/CreateW9Form201Response.md)
- - [Avalara.SDK.model.A1099.V2.CreateW9FormRequest](docs/A1099/V2/CreateW9FormRequest.md)
- - [Avalara.SDK.model.A1099.V2.EntryStatusResponse](docs/A1099/V2/EntryStatusResponse.md)
- - [Avalara.SDK.model.A1099.V2.ErrorResponse](docs/A1099/V2/ErrorResponse.md)
- - [Avalara.SDK.model.A1099.V2.ErrorResponseItem](docs/A1099/V2/ErrorResponseItem.md)
- - [Avalara.SDK.model.A1099.V2.FederalEfileError](docs/A1099/V2/FederalEfileError.md)
- - [Avalara.SDK.model.A1099.V2.FederalEfileErrorResponse](docs/A1099/V2/FederalEfileErrorResponse.md)
- - [Avalara.SDK.model.A1099.V2.FederalEfileStatusDetail](docs/A1099/V2/FederalEfileStatusDetail.md)
- - [Avalara.SDK.model.A1099.V2.Form1042S](docs/A1099/V2/Form1042S.md)
- - [Avalara.SDK.model.A1099.V2.Form1095B](docs/A1099/V2/Form1095B.md)
- - [Avalara.SDK.model.A1099.V2.Form1095C](docs/A1099/V2/Form1095C.md)
- - [Avalara.SDK.model.A1099.V2.Form1098](docs/A1099/V2/Form1098.md)
- - [Avalara.SDK.model.A1099.V2.Form1098E](docs/A1099/V2/Form1098E.md)
- - [Avalara.SDK.model.A1099.V2.Form1098T](docs/A1099/V2/Form1098T.md)
- - [Avalara.SDK.model.A1099.V2.Form1099B](docs/A1099/V2/Form1099B.md)
- - [Avalara.SDK.model.A1099.V2.Form1099Base](docs/A1099/V2/Form1099Base.md)
- - [Avalara.SDK.model.A1099.V2.Form1099C](docs/A1099/V2/Form1099C.md)
- - [Avalara.SDK.model.A1099.V2.Form1099Div](docs/A1099/V2/Form1099Div.md)
- - [Avalara.SDK.model.A1099.V2.Form1099G](docs/A1099/V2/Form1099G.md)
- - [Avalara.SDK.model.A1099.V2.Form1099Int](docs/A1099/V2/Form1099Int.md)
- - [Avalara.SDK.model.A1099.V2.Form1099K](docs/A1099/V2/Form1099K.md)
- - [Avalara.SDK.model.A1099.V2.Form1099ListRequest](docs/A1099/V2/Form1099ListRequest.md)
- - [Avalara.SDK.model.A1099.V2.Form1099Misc](docs/A1099/V2/Form1099Misc.md)
- - [Avalara.SDK.model.A1099.V2.Form1099Nec](docs/A1099/V2/Form1099Nec.md)
- - [Avalara.SDK.model.A1099.V2.Form1099Patr](docs/A1099/V2/Form1099Patr.md)
- - [Avalara.SDK.model.A1099.V2.Form1099R](docs/A1099/V2/Form1099R.md)
- - [Avalara.SDK.model.A1099.V2.Form1099S](docs/A1099/V2/Form1099S.md)
- - [Avalara.SDK.model.A1099.V2.Form1099Sa](docs/A1099/V2/Form1099Sa.md)
- - [Avalara.SDK.model.A1099.V2.Form1099StatusDetail](docs/A1099/V2/Form1099StatusDetail.md)
- - [Avalara.SDK.model.A1099.V2.Form1099W2](docs/A1099/V2/Form1099W2.md)
- - [Avalara.SDK.model.A1099.V2.Form5498](docs/A1099/V2/Form5498.md)
- - [Avalara.SDK.model.A1099.V2.FormW2G](docs/A1099/V2/FormW2G.md)
- - [Avalara.SDK.model.A1099.V2.Get1099Form200Response](docs/A1099/V2/Get1099Form200Response.md)
- - [Avalara.SDK.model.A1099.V2.IntermediaryOrFlowThrough](docs/A1099/V2/IntermediaryOrFlowThrough.md)
- - [Avalara.SDK.model.A1099.V2.IrisFormBase](docs/A1099/V2/IrisFormBase.md)
- - [Avalara.SDK.model.A1099.V2.IrsResponse](docs/A1099/V2/IrsResponse.md)
- - [Avalara.SDK.model.A1099.V2.IssuerRequest](docs/A1099/V2/IssuerRequest.md)
- - [Avalara.SDK.model.A1099.V2.IssuerResponse](docs/A1099/V2/IssuerResponse.md)
- - [Avalara.SDK.model.A1099.V2.IssuerWriteResponse](docs/A1099/V2/IssuerWriteResponse.md)
- - [Avalara.SDK.model.A1099.V2.JobResponse](docs/A1099/V2/JobResponse.md)
- - [Avalara.SDK.model.A1099.V2.OfferAndCoverage](docs/A1099/V2/OfferAndCoverage.md)
- - [Avalara.SDK.model.A1099.V2.PaginatedQueryResultModelBulkTinMatchResultItemResponse](docs/A1099/V2/PaginatedQueryResultModelBulkTinMatchResultItemResponse.md)
- - [Avalara.SDK.model.A1099.V2.PaginatedQueryResultModelCompanyResponse](docs/A1099/V2/PaginatedQueryResultModelCompanyResponse.md)
- - [Avalara.SDK.model.A1099.V2.PaginatedQueryResultModelForm1099Base](docs/A1099/V2/PaginatedQueryResultModelForm1099Base.md)
- - [Avalara.SDK.model.A1099.V2.PaginatedQueryResultModelIssuerResponse](docs/A1099/V2/PaginatedQueryResultModelIssuerResponse.md)
- - [Avalara.SDK.model.A1099.V2.PaginatedQueryResultModelW9FormBaseResponse](docs/A1099/V2/PaginatedQueryResultModelW9FormBaseResponse.md)
- - [Avalara.SDK.model.A1099.V2.PrimaryWithholdingAgent](docs/A1099/V2/PrimaryWithholdingAgent.md)
- - [Avalara.SDK.model.A1099.V2.RealTimeTinMatchIrsResponse](docs/A1099/V2/RealTimeTinMatchIrsResponse.md)
- - [Avalara.SDK.model.A1099.V2.RealTimeTinMatchRequest](docs/A1099/V2/RealTimeTinMatchRequest.md)
- - [Avalara.SDK.model.A1099.V2.RealTimeTinMatchResponse](docs/A1099/V2/RealTimeTinMatchResponse.md)
- - [Avalara.SDK.model.A1099.V2.ResubmitRejectedFormsResponse](docs/A1099/V2/ResubmitRejectedFormsResponse.md)
- - [Avalara.SDK.model.A1099.V2.StateAndLocalWithholding](docs/A1099/V2/StateAndLocalWithholding.md)
- - [Avalara.SDK.model.A1099.V2.StateEfileStatusDetail](docs/A1099/V2/StateEfileStatusDetail.md)
- - [Avalara.SDK.model.A1099.V2.SubstantialUsOwnerRequest](docs/A1099/V2/SubstantialUsOwnerRequest.md)
- - [Avalara.SDK.model.A1099.V2.SubstantialUsOwnerResponse](docs/A1099/V2/SubstantialUsOwnerResponse.md)
- - [Avalara.SDK.model.A1099.V2.TinMatchStatusResponse](docs/A1099/V2/TinMatchStatusResponse.md)
- - [Avalara.SDK.model.A1099.V2.ValidationError](docs/A1099/V2/ValidationError.md)
- - [Avalara.SDK.model.A1099.V2.W4FormMinimalRequest](docs/A1099/V2/W4FormMinimalRequest.md)
- - [Avalara.SDK.model.A1099.V2.W4FormRequest](docs/A1099/V2/W4FormRequest.md)
- - [Avalara.SDK.model.A1099.V2.W4FormResponse](docs/A1099/V2/W4FormResponse.md)
- - [Avalara.SDK.model.A1099.V2.W8BenEFormMinimalRequest](docs/A1099/V2/W8BenEFormMinimalRequest.md)
- - [Avalara.SDK.model.A1099.V2.W8BenEFormRequest](docs/A1099/V2/W8BenEFormRequest.md)
- - [Avalara.SDK.model.A1099.V2.W8BenEFormResponse](docs/A1099/V2/W8BenEFormResponse.md)
- - [Avalara.SDK.model.A1099.V2.W8BenFormMinimalRequest](docs/A1099/V2/W8BenFormMinimalRequest.md)
- - [Avalara.SDK.model.A1099.V2.W8BenFormRequest](docs/A1099/V2/W8BenFormRequest.md)
- - [Avalara.SDK.model.A1099.V2.W8BenFormResponse](docs/A1099/V2/W8BenFormResponse.md)
- - [Avalara.SDK.model.A1099.V2.W8ImyFormMinimalRequest](docs/A1099/V2/W8ImyFormMinimalRequest.md)
- - [Avalara.SDK.model.A1099.V2.W8ImyFormRequest](docs/A1099/V2/W8ImyFormRequest.md)
- - [Avalara.SDK.model.A1099.V2.W8ImyFormResponse](docs/A1099/V2/W8ImyFormResponse.md)
- - [Avalara.SDK.model.A1099.V2.W9FormBaseMinimalRequest](docs/A1099/V2/W9FormBaseMinimalRequest.md)
- - [Avalara.SDK.model.A1099.V2.W9FormBaseRequest](docs/A1099/V2/W9FormBaseRequest.md)
- - [Avalara.SDK.model.A1099.V2.W9FormBaseResponse](docs/A1099/V2/W9FormBaseResponse.md)
- - [Avalara.SDK.model.A1099.V2.W9FormMinimalRequest](docs/A1099/V2/W9FormMinimalRequest.md)
- - [Avalara.SDK.model.A1099.V2.W9FormRequest](docs/A1099/V2/W9FormRequest.md)
- - [Avalara.SDK.model.A1099.V2.W9FormResponse](docs/A1099/V2/W9FormResponse.md)
+ - [Avalara.SDK.model.CrossBorder.V1.CalculationRequest](docs/CrossBorder/V1/CalculationRequest.md)
+ - [Avalara.SDK.model.CrossBorder.V1.CalculationRequestItem](docs/CrossBorder/V1/CalculationRequestItem.md)
+ - [Avalara.SDK.model.CrossBorder.V1.CalculationResponse](docs/CrossBorder/V1/CalculationResponse.md)
+ - [Avalara.SDK.model.CrossBorder.V1.CalculationResponseItem](docs/CrossBorder/V1/CalculationResponseItem.md)
+ - [Avalara.SDK.model.CrossBorder.V1.ClassificationPrediction](docs/CrossBorder/V1/ClassificationPrediction.md)
+ - [Avalara.SDK.model.CrossBorder.V1.ClassificationRequest](docs/CrossBorder/V1/ClassificationRequest.md)
+ - [Avalara.SDK.model.CrossBorder.V1.ClassificationResponse](docs/CrossBorder/V1/ClassificationResponse.md)
+ - [Avalara.SDK.model.CrossBorder.V1.Commodity](docs/CrossBorder/V1/Commodity.md)
+ - [Avalara.SDK.model.CrossBorder.V1.CooPrediction](docs/CrossBorder/V1/CooPrediction.md)
+ - [Avalara.SDK.model.CrossBorder.V1.CooPredictionRequest](docs/CrossBorder/V1/CooPredictionRequest.md)
+ - [Avalara.SDK.model.CrossBorder.V1.CooPredictionResponse](docs/CrossBorder/V1/CooPredictionResponse.md)
+ - [Avalara.SDK.model.CrossBorder.V1.CostComponent](docs/CrossBorder/V1/CostComponent.md)
+ - [Avalara.SDK.model.CrossBorder.V1.DescriptionEnhanceRequest](docs/CrossBorder/V1/DescriptionEnhanceRequest.md)
+ - [Avalara.SDK.model.CrossBorder.V1.DescriptionEnhanceResponse](docs/CrossBorder/V1/DescriptionEnhanceResponse.md)
+ - [Avalara.SDK.model.CrossBorder.V1.PricePredictionRequest](docs/CrossBorder/V1/PricePredictionRequest.md)
+ - [Avalara.SDK.model.CrossBorder.V1.PricePredictionResponse](docs/CrossBorder/V1/PricePredictionResponse.md)
+ - [Avalara.SDK.model.CrossBorder.V1.PriceRange](docs/CrossBorder/V1/PriceRange.md)
+ - [Avalara.SDK.model.CrossBorder.V1.Problem](docs/CrossBorder/V1/Problem.md)
+ - [Avalara.SDK.model.CrossBorder.V1.RegionCode](docs/CrossBorder/V1/RegionCode.md)
+ - [Avalara.SDK.model.CrossBorder.V1.Restriction](docs/CrossBorder/V1/Restriction.md)
+ - [Avalara.SDK.model.CrossBorder.V1.RestrictionRequest](docs/CrossBorder/V1/RestrictionRequest.md)
+ - [Avalara.SDK.model.CrossBorder.V1.RestrictionResponse](docs/CrossBorder/V1/RestrictionResponse.md)
+ - [Avalara.SDK.model.CrossBorder.V1.ScreeningAddress](docs/CrossBorder/V1/ScreeningAddress.md)
+ - [Avalara.SDK.model.CrossBorder.V1.ScreeningDecision](docs/CrossBorder/V1/ScreeningDecision.md)
+ - [Avalara.SDK.model.CrossBorder.V1.ScreeningMatch](docs/CrossBorder/V1/ScreeningMatch.md)
+ - [Avalara.SDK.model.CrossBorder.V1.ScreeningParty](docs/CrossBorder/V1/ScreeningParty.md)
+ - [Avalara.SDK.model.CrossBorder.V1.ScreeningRequest](docs/CrossBorder/V1/ScreeningRequest.md)
+ - [Avalara.SDK.model.CrossBorder.V1.ScreeningResponse](docs/CrossBorder/V1/ScreeningResponse.md)
+ - [Avalara.SDK.model.CrossBorder.V1.ScreeningResult](docs/CrossBorder/V1/ScreeningResult.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSearchCvdAdd](docs/CrossBorder/V1/TariffSearchCvdAdd.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSearchDuty](docs/CrossBorder/V1/TariffSearchDuty.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSearchExemption](docs/CrossBorder/V1/TariffSearchExemption.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSearchFtaRate](docs/CrossBorder/V1/TariffSearchFtaRate.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSearchPunitiveRate](docs/CrossBorder/V1/TariffSearchPunitiveRate.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSearchPunitiveRelief](docs/CrossBorder/V1/TariffSearchPunitiveRelief.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSearchRate](docs/CrossBorder/V1/TariffSearchRate.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSearchRequest](docs/CrossBorder/V1/TariffSearchRequest.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSearchRestriction](docs/CrossBorder/V1/TariffSearchRestriction.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSearchSection232Material](docs/CrossBorder/V1/TariffSearchSection232Material.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSearchSection232Parameters](docs/CrossBorder/V1/TariffSearchSection232Parameters.md)
+ - [Avalara.SDK.model.CrossBorder.V1.TariffSnapshot](docs/CrossBorder/V1/TariffSnapshot.md)
+ - [Avalara.SDK.model.CrossBorder.V1.Weight](docs/CrossBorder/V1/Weight.md)
+ - [Avalara.SDK.model.CrossBorder.V1.WeightPredictionRequest](docs/CrossBorder/V1/WeightPredictionRequest.md)
+ - [Avalara.SDK.model.CrossBorder.V1.WeightPredictionResponse](docs/CrossBorder/V1/WeightPredictionResponse.md)
+ - [Avalara.SDK.model.CrossBorder.V1.WeightRange](docs/CrossBorder/V1/WeightRange.md)

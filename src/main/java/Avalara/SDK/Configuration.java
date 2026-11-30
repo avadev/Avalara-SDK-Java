@@ -52,6 +52,11 @@ public class Configuration {
     private static final String TRACK1099_SERVICE_SBX_URL = "https://api.sbx.avalara.com/avalara1099";
     private static final String TRACK1099_SERVICE_PRD_URL = "https://api.avalara.com/avalara1099";
 
+    private static final String CROSSBORDER_SERVICE_DEV_URL = "https://trade.api.dev.avalara.io";
+    private static final String CROSSBORDER_SERVICE_QA_URL = "https://trade.api.qa.avalara.io";
+    private static final String CROSSBORDER_SERVICE_SBX_URL = "https://trade.api.sbx.avalara.com";
+    private static final String CROSSBORDER_SERVICE_PRD_URL = "https://trade.api.avalara.com";
+
     /**
      * Gets or sets the Username (HTTP basic authentication).
      */
@@ -244,6 +249,24 @@ public class Configuration {
                         return TRACK1099_SERVICE_QA_URL;
                     case DEV:
                         return TRACK1099_SERVICE_DEV_URL;
+                    case Test:
+                        if (this.getTestBasePath() == null)
+                            throw new NullPointerException(
+                                    "When Environment is set to 'Test', the Test URL is a required parameter.");
+                        return this.getTestBasePath();
+                    default:
+                        throw new Error("Environment does not match any base path.");
+                }
+            case CrossBorder:
+                switch (this.getEnvironment()) {
+                    case Production:
+                        return CROSSBORDER_SERVICE_PRD_URL;
+                    case Sandbox:
+                        return CROSSBORDER_SERVICE_SBX_URL;
+                    case QA:
+                        return CROSSBORDER_SERVICE_QA_URL;
+                    case DEV:
+                        return CROSSBORDER_SERVICE_DEV_URL;
                     case Test:
                         if (this.getTestBasePath() == null)
                             throw new NullPointerException(

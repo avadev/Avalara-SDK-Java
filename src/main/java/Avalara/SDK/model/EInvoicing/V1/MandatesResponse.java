@@ -234,9 +234,19 @@ public class MandatesResponse {
       if ((jsonObj.get("@nextLink") != null && !jsonObj.get("@nextLink").isJsonNull()) && !jsonObj.get("@nextLink").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `@nextLink` to be a primitive type in the JSON string but got `%s`", jsonObj.get("@nextLink").toString()));
       }
-      // ensure the optional json data is an array if present
-      if (jsonObj.get("value") != null && !jsonObj.get("value").isJsonNull() && !jsonObj.get("value").isJsonArray()) {
-        throw new IllegalArgumentException(String.format("Expected the field `value` to be an array in the JSON string but got `%s`", jsonObj.get("value").toString()));
+      if (jsonObj.get("value") != null && !jsonObj.get("value").isJsonNull()) {
+        JsonArray jsonArrayvalue = jsonObj.getAsJsonArray("value");
+        if (jsonArrayvalue != null) {
+          // ensure the json data is an array
+          if (!jsonObj.get("value").isJsonArray()) {
+            throw new IllegalArgumentException(String.format("Expected the field `value` to be an array in the JSON string but got `%s`", jsonObj.get("value").toString()));
+          }
+
+          // validate the optional field `value` (array)
+          for (int i = 0; i < jsonArrayvalue.size(); i++) {
+            Mandate.validateJsonElement(jsonArrayvalue.get(i));
+          };
+        }
       }
   }
 
